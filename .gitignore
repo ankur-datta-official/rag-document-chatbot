@@ -1,0 +1,15 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# Vector store data
+data/vector_store/*.faiss
+data/vector_store/*.meta
+
+# OS files
+.DS_Store
+Thumbs.db

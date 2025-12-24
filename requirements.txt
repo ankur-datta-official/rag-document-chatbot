@@ -1,0 +1,27 @@
+# FastAPI & server
+fastapi
+uvicorn
+python-multipart
+
+# Environment & validation
+python-dotenv
+pydantic
+
+# Document processing
+pdfplumber
+python-docx
+pandas
+pillow
+PyMuPDF
+
+# OCR
+pytesseract
+
+# Embeddings & vector store
+sentence-transformers
+faiss-cpu
+numpy
+
+# LLM (local)
+transformers
+torch
